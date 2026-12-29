@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Job Watch",
+  "version": "1.6.1",
+  "description": "Watches your LinkedIn job search, and scores jobs on LinkedIn and Naukri 1–10 against your profile.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "https://www.naukri.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Job Watch"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.naukri.com/*"
+      ],
+      "js": [
+        "naukri-page.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/Allo.woff2"
+      ],
+      "matches": [
+        "https://www.naukri.com/*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.shot { display: grid; width: 1280px; height: 800px; overflow: hidden; align-items: center; background: #e7efec; color: #161617; }
+.shot.side { grid-template-columns: 1fr 520px; gap: 64px; padding: 0 72px; }
+.shot.side.wide { grid-template-columns: 372px 1fr; gap: 48px; padding: 0 0 0 64px; }
+.say h1 { font-size: 52px; font-weight: 500; line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
+.wide .say h1 { font-size: 44px; }
+.say p { max-width: 24em; margin-top: 20px; font-size: 22px; line-height: 1.4; text-wrap: pretty; }
+.say small { display: block; margin-top: 28px; color: #4c5a55; font-size: 16px; }
+.side:not(.wide) .ui { zoom: 1.27; }
+.ui .popup { border-radius: 14px; box-shadow: 0 1px 2px #0f5c4a1f, 0 16px 40px #0f5c4a29; overflow: hidden; }
+.wide .ui { align-self: stretch; background: #f8f9fa; }
+.wide .nk { width: 640px; zoom: 1.24; padding: 28px; }

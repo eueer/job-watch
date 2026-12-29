@@ -1,0 +1,15 @@
+node_modules
+.DS_Store
+
+# Personal settings. Never commit these.
+my-settings.json
+
+# Made by npm run design
+design/out
+design/shots
+design/canvas
+
+# Store upload files and submission notes
+store/*.zip
+store/job-watch-*/
+store/listing.md
